@@ -10,8 +10,8 @@ Analysis of HRSA's **2022 Health Center Patient Survey (HCPS)** public use file.
 - **Insurance type was not significant after adjustment.** The higher raw CVD rate among Medicare patients (18.8%) reflects age.
 - **Hypertension care cascade:** 87% of hypertensive adults were prescribed BP medication, 79% are currently taking it, and only **59% regularly check their blood pressure**. The gaps are in adherence and self-monitoring, not in prescribing.
 
-![Forest plot](output/hcps_cvd_forest_plot.png)
-![Care cascade](output/hcps_htn_cascade.png)
+![Forest plot](hcps_cvd_forest_plot.png)
+![Care cascade](hcps_htn_cascade.png)
 
 ## Implications for health centers
 
